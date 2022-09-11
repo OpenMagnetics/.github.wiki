@@ -2,6 +2,7 @@ Books:
 
 [Marian Kazimierczuk(auth.) - High-Frequency Magnetic Components, Second Edition (2013, John Wiley & Sons, Ltd).pdf](https://github.com/OpenMagnetics/.github/files/9542475/Marian.Kazimierczuk.auth.-.High-Frequency.Magnetic.Components.Second.Edition.2013.John.Wiley.Sons.Ltd.-.libgen.lc.pdf)
 
+
 ***
 
 Papers:
@@ -12,9 +13,17 @@ Papers:
     * Roshen's Hysteresis model: [Ferrite Core Loss for Power Magnetic Components Design.pdf](https://github.com/OpenMagnetics/.github/files/9542666/A.Practical.Accurate.and.Very.General.Core.Loss.Model.for.Nonsinusoidal.Waveforms.pdf)
     * Roshen's full model: [A Practical, Accurate and Very General Core Loss Model for Nonsinusoidal Waveforms.pdf](https://github.com/OpenMagnetics/.github/files/9542665/Ferrite.Core.Loss.for.Power.Magnetic.Components.Design.pdf)
 
-* Fringing field:
+* Fringing field losses:
     * [Winding Loss from An Air-Gap.pdf](https://github.com/OpenMagnetics/.github/files/9542671/Winding.Loss.from.An.Air-Gap.pdf)
     * [Fringing Field Formulas and Winding Loss Due to an Air Gap.pdf](https://github.com/OpenMagnetics/.github/files/9542673/Fringing.Field.Formulas.and.Winding.Loss.Due.to.an.Air.Gap.pdf)
+
+* Inductance/Reluctance:
+    * Mühlethaler model: [A Novel Approach for 3D Air Gap Reluctance Calculations.pdf](https://github.com/OpenMagnetics/.github/files/9542906/A.Novel.Approach.for.3D.Air.Gap.Reluctance.Calculations.pdf)
+    * Balakrishnan model: [Air-Gap Reluctance and Inductance Calculations for Magnetic Circuits Using a Schwarz–Christoffel Transformation.pdf](https://github.com/OpenMagnetics/.github/files/9542964/Air-Gap.Reluctance.and.Inductance.Calculations.for.Magnetic.Circuits.Using.a.Schwarz.Christoffel.Transformation.pdf)
+    * Stenglein: [The Reluctance of Large Air Gaps in Ferrite Cores.pdf](https://github.com/OpenMagnetics/.github/files/9542984/The.Reluctance.of.Large.Air.Gaps.in.Ferrite.Cores.pdf)
+    * Zhang: [Improved Calculation Method for Inductance Value of the Air-Gap Inductor.pdf](https://github.com/OpenMagnetics/.github/files/9542989/Improved.Calculation.Method.for.Inductance.Value.of.the.Air-Gap.Inductor.pdf)
+
+
 
 
 
