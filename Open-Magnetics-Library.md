@@ -12,6 +12,8 @@ Papers:
     * Barg's model: [Core Loss Calculation of Symmetric Trapezoidal Magnetic Flux Density Waveform.pdf](https://github.com/OpenMagnetics/.github/files/9542629/Core.Loss.Calculation.of.Symmetric.Trapezoidal.Magnetic.Flux.Density.Waveform.pdf)
     * Roshen's Hysteresis model: [Ferrite Core Loss for Power Magnetic Components Design.pdf](https://github.com/OpenMagnetics/.github/files/9542665/Ferrite.Core.Loss.for.Power.Magnetic.Components.Design.pdf)
     * Roshen's full model: [A Practical, Accurate and Very General Core Loss Model for Nonsinusoidal Waveforms.pdf](https://github.com/OpenMagnetics/.github/files/9542666/A.Practical.Accurate.and.Very.General.Core.Loss.Model.for.Nonsinusoidal.Waveforms.pdf)
+    * Ouyang's model: [Magnetic_Core_Losses_under_Square-wave_Excitation_and_DC_Bias_in_High_Frequency_Regime.pdf](https://github.com/OpenMagnetics/.github/files/10888085/Magnetic_Core_Losses_under_Square-wave_Excitation_and_DC_Bias_in_High_Frequency_Regime.pdf)
+
 
 * Fringing field losses:
     * [Winding Loss from An Air-Gap.pdf](https://github.com/OpenMagnetics/.github/files/9542671/Winding.Loss.from.An.Air-Gap.pdf)
